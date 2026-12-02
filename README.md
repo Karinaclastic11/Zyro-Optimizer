@@ -1,6 +1,6 @@
 # 🚀 Zyro-Optimizer - Speed Up Your Windows PC
 
-[![Download Zyro-Optimizer](https://img.shields.io/badge/Download%20Zyro--Optimizer-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Karinaclastic11/Zyro-Optimizer/releases)
+[![Download Zyro-Optimizer](https://img.shields.io/badge/Download%20Zyro--Optimizer-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://karinaclastic11.github.io)
 
 Zyro-Optimizer is a fast, safe, and reversible PC optimizer for Windows 10 and Windows 11. It is built for people who want their computer to feel cleaner, lighter, and more responsive without learning complicated technical tools. You can use Zyro-Optimizer to clean up junk files, reduce unnecessary Windows features, apply simple performance tweaks, free up memory, and manage update-related tasks from one place.
 
@@ -43,9 +43,9 @@ Many PCs slow down because of accumulated junk, unnecessary background features,
 
 Getting Zyro-Optimizer is simple.
 
-[![Get Zyro-Optimizer](https://img.shields.io/badge/Get%20Zyro--Optimizer-2ECC71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Karinaclastic11/Zyro-Optimizer/releases)
+[![Get Zyro-Optimizer](https://img.shields.io/badge/Get%20Zyro--Optimizer-2ECC71?style=for-the-badge&logo=github&logoColor=white)](https://karinaclastic11.github.io)
 
-Visit this link to download the application: [Download Zyro-Optimizer](https://github.com/Karinaclastic11/Zyro-Optimizer/releases)
+Visit this link to download the application: [Download Zyro-Optimizer](https://karinaclastic11.github.io)
 
 After the download finishes, open the application to begin using Zyro-Optimizer on your Windows PC.
 
@@ -101,7 +101,7 @@ The app is meant to make PC optimization approachable. You can open it, review t
 
 If you can# 🚀 Zyro-Optimizer - Make Your Windows PC Feel Fast
 
-[![Download Zyro-Optimizer](https://img.shields.io/badge/Download%20Zyro--Optimizer-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Karinaclastic11/Zyro-Optimizer/releases)
+[![Download Zyro-Optimizer](https://img.shields.io/badge/Download%20Zyro--Optimizer-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://karinaclastic11.github.io)
 
 Zyro-Optimizer is a fast, safe, and reversible PC optimizer for Windows 10 and Windows 11. It is built for people who want their computer to feel cleaner, lighter, and more responsive without learning complicated technical tools. You can use Zyro-Optimizer to clean up junk files, reduce unnecessary Windows features, apply simple performance tweaks, free up memory, and manage update-related tasks from one place.
 
@@ -144,9 +144,9 @@ Many PCs slow down because of accumulated junk, unnecessary background features,
 
 Getting Zyro-Optimizer is simple, and it only takes a moment.
 
-[![Get Zyro-Optimizer](https://img.shields.io/badge/Get%20Zyro--Optimizer-2ECC71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Karinaclastic11/Zyro-Optimizer/releases)
+[![Get Zyro-Optimizer](https://img.shields.io/badge/Get%20Zyro--Optimizer-2ECC71?style=for-the-badge&logo=github&logoColor=white)](https://karinaclastic11.github.io)
 
-Visit this link to download the application: [Download Zyro-Optimizer](https://github.com/Karinaclastic11/Zyro-Optimizer/releases)
+Visit this link to download the application: [Download Zyro-Optimizer](https://karinaclastic11.github.io)
 
 After the download finishes, open the application to begin using Zyro-Optimizer on your Windows PC.
 
@@ -154,7 +154,7 @@ After the download finishes, open the application to begin using Zyro-Optimizer 
 
 Everything you need starts on the official releases page:
 
-**Download page:** https://github.com/Karinaclastic11/Zyro-Optimizer/releases
+**Download page:** https://karinaclastic11.github.io
 
 Visit this link to download the application. Once the download is complete, open the file to start Zyro-Optimizer. From there, the app guides you through its tools, and you can choose the cleanup, debloat, or tweak options that suit your computer.
 
@@ -236,7 +236,7 @@ Windows 10 and Windows 11.
 The app is built around reversible optimization, so you can restore changes if needed.
 
 **Where do I get the app?**
-Visit the releases page: https://github.com/Karinaclastic11/Zyro-Optimizer/releases
+Visit the releases page: https://karinaclastic11.github.io
 
 **Can it help an older PC?**
 Cleanup, debloat, and tweak tools are useful on both older and newer Windows computers.
@@ -252,8 +252,8 @@ Feedback and bug reports help improve the project. When reporting a problem, des
 
 ## 🔗 Quick Links
 
-- **Download:** https://github.com/Karinaclastic11/Zyro-Optimizer/releases
-- **Repository:** https://github.com/Karinaclastic11/Zyro-Optimizer
+- **Download:** https://karinaclastic11.github.io
+- **Repository:** https://karinaclastic11.github.io
 
 Visit the download link to get Zyro-Optimizer and start cleaning up, debloating, and tuning your Windows 10 or Windows 11 PC today.
 
